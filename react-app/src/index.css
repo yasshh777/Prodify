@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* src/index.css or App.css */
+
+.color-empty {
+  fill: #e5e7eb; /* Tailwind gray-200 for no data */
+}
+
+.color-scale-1 {
+  fill: #c084fc; /* primary-400 */
+}
+.color-scale-2 {
+  fill: #a855f7; /* primary-500 */
+}
+.color-scale-3 {
+  fill: #9333ea; /* primary-600 */
+}
+.color-scale-4 {
+  fill: #7e22ce; /* primary-700 */
+}
+.color-scale-5 {
+  fill: #6b21a8; /* primary-800 */
+}
+
+/* Prevent layout shift due to scrollbar */
+body {
+  overflow-y: scroll;
+}
